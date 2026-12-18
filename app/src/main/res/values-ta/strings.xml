@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">ஒலிப்பதிவி</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">பகிர்</string>
     <string name="share_selected">தேர்ந்தவை பகிர்</string>
     <string name="stop">நிறுத்து</string>

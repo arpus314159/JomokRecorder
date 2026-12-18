@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">녹음기</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">공유</string>
     <string name="share_selected">선택 항목 공유</string>
     <string name="stop">정지</string>

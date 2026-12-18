@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Gravadora</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">Comparteix</string>
     <string name="share_selected">Comparteix selecció</string>
     <string name="stop">Para</string>

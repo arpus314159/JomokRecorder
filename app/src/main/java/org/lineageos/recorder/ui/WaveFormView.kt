@@ -15,6 +15,7 @@ import android.view.View
 import androidx.annotation.ColorInt
 import com.google.android.material.color.MaterialColors
 import org.lineageos.recorder.R
+import org.lineageos.recorder.RustCore
 import kotlin.math.pow
 import kotlin.math.sin
 
@@ -132,7 +133,7 @@ class WaveFormView @JvmOverloads constructor(
     fun setAmplitude(amplitude: Int) {
         synchronized(ampLock) {
             this.amplitude =
-                (amplitude / maxAudioValue).coerceAtMost(idleAmplitude)
+                RustCore.safeNormalizeAmplitude(amplitude, maxAudioValue, idleAmplitude)
         }
     }
 

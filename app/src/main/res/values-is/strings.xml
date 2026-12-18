@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Upptaka</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">Deila</string>
     <string name="share_selected">Deila völdu</string>
     <string name="stop">Stöðva</string>

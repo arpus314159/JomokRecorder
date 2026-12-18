@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Registradora</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">Cumpartzi</string>
     <string name="share_selected">Cumpartzi sa seletzione</string>
     <string name="stop">Firma</string>

@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">تۆمارکەر</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">هاوبەشکردن</string>
     <string name="share_selected">هاوبەشکردنی هەڵبژێردراو</string>
     <string name="stop">وەستاندن</string>

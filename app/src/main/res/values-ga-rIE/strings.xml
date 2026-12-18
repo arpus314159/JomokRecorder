@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Taifeadán</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">Comhroinn</string>
     <string name="share_selected">Roinn roghnaithe</string>
     <string name="stop">Stop</string>

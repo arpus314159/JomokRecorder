@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Trình ghi lại</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">Chia sẻ</string>
     <string name="share_selected">Chia sẻ mục đã chọn</string>
     <string name="stop">Dừng</string>

@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Rekordér</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">Sdílet</string>
     <string name="share_selected">Sdílet vybrané</string>
     <string name="stop">Stop</string>

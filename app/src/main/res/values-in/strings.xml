@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Perekam</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">Bagikan</string>
     <string name="share_selected">Bagikan yang dipilih</string>
     <string name="stop">Hentikan</string>

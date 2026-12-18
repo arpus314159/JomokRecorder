@@ -7,3 +7,4 @@
 /captures
 .externalNativeBuild
 /app/build
+rust_core/target/

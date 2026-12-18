@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">Clàradair</string>
+    <string name="app_name">JomokRecorder</string>
     <string name="share">Co-roinn</string>
     <string name="share_selected">Co-roinn na thagh thu</string>
     <string name="stop">Cuir stad air</string>
