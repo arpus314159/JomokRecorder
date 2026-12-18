@@ -304,7 +304,7 @@ class SoundRecorderService : LifecycleService() {
         } else {
             getExternalFilesDir(Environment.DIRECTORY_MUSIC)
                 ?.resolve(LEGACY_MUSIC_DIR)
-        } ?: throw Exception("Null external files dir")
+        } ?: filesDir.resolve("Recordings")
 
         val file = recordingDir.resolve(String.format(fileName, extension))
 
